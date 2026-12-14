@@ -1,0 +1,18 @@
+{
+  "name": "smartcompare",
+  "version": "5.0.0",
+  "description": "SmartCompare v5 - live public-page product search (Amazon, eBay, Etsy, Shopify), smart cross-store matching, Albert AI Assistant, analytics and PostgreSQL/SQLite database. Node.js + Vercel ready.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js",
+    "test": "node tests/db.mjs && node tests/run.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

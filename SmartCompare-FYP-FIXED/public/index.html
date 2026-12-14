@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SmartCompare · Compare prices across Amazon, eBay, Etsy & Shopify</title>
+<meta name="description" content="Compare products by name, link or photo. Live prices from Amazon, eBay, Etsy and Shopify with a transparent Smart Score.">
+<meta name="theme-color" content="#0a9168">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+<script>
+  // apply saved theme + screen size before first paint (no flash)
+  try {
+    var t = localStorage.getItem('sc.theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.dataset.theme = t;
+    document.documentElement.dataset.boot = localStorage.getItem('sc.device') || 'auto';
+  } catch (e) {}
+</script>
+</head>
+<body>
+<noscript><p style="padding:2rem;font-family:sans-serif">SmartCompare needs JavaScript. Please enable it.</p></noscript>
+<div id="stage">
+  <div id="frame" data-device="auto">
+    <div id="scroller">
+      <header id="topbar" class="topbar"></header>
+      <main id="view" tabindex="-1"><div id="boot" class="loading"><span class="spin"></span><span>Loading SmartCompare…</span></div></main>
+      <footer id="footer" class="footer"></footer>
+    </div>
+    <div id="chat-root"></div>
+    <div id="modal-root" class="modal-root"></div>
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+  </div>
+</div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
